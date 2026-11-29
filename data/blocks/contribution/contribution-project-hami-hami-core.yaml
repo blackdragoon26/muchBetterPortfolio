@@ -1,0 +1,49 @@
+id: contribution:project-hami-hami-core
+kind: contribution
+source: github
+tags:
+  - systems
+  - opensource
+machine:
+  pullRequests:
+    - additions: 200
+      changedFiles: 3
+      deletions: 1
+      href: https://github.com/Project-HAMi/HAMi-core/pull/452
+      mergedAt: "2026-11-29T08:02:24Z"
+      number: 452
+      title: 'fix(multiprocess): clamp nvmlDevicesCount in init_device_info'
+    - additions: 187
+      changedFiles: 3
+      deletions: 4
+      href: https://github.com/Project-HAMi/HAMi-core/pull/449
+      mergedAt: "2026-11-29T08:00:24Z"
+      number: 449
+      title: 'fix(allocator): hold mutex in remove_chunk_only and list readers'
+    - additions: 32
+      changedFiles: 2
+      deletions: 7
+      href: https://github.com/Project-HAMi/HAMi-core/pull/450
+      mergedAt: "2026-11-29T07:58:25Z"
+      number: 450
+      title: 'fix(multiprocess): return ~0u on NVML error in nvml_to_cuda_map'
+    - additions: 129
+      changedFiles: 3
+      deletions: 1
+      href: https://github.com/Project-HAMi/HAMi-core/pull/444
+      mergedAt: "2026-11-28T22:50:25Z"
+      number: 444
+      title: 'fix(nvml): return NVML_ERROR_INVALID_ARGUMENT when nvmlDeviceGetMemoryInfo memory is NULL'
+  repository: Project-HAMi/HAMi-core
+  stars: 358
+content:
+  entries:
+    - number: 452
+      summary: ""
+    - number: 449
+      summary: ""
+    - number: 450
+      summary: ""
+    - number: 444
+      summary: ""
+  label: Project-HAMi/HAMi-core

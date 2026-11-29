@@ -5,6 +5,13 @@ tags:
   - opensource
 machine:
   pullRequests:
+    - additions: 120
+      changedFiles: 5
+      deletions: 0
+      href: https://github.com/Project-HAMi/volcano-vgpu-device-plugin/pull/278
+      mergedAt: "2026-11-28T22:50:20Z"
+      number: 278
+      title: 'feat(vgpu): probe NVIDIA driver and dmem regions at startup'
     - additions: 677
       changedFiles: 9
       deletions: 53
