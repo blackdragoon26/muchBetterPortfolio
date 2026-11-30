@@ -6,6 +6,13 @@ tags:
   - opensource
 machine:
   pullRequests:
+    - additions: 283
+      changedFiles: 3
+      deletions: 1
+      href: https://github.com/Project-HAMi/HAMi-core/pull/454
+      mergedAt: "2026-11-29T16:59:26Z"
+      number: 454
+      title: 'fix(cuda): guard NULL config and prop/handle in cuLaunchKernelEx and cuMemCreate'
     - additions: 200
       changedFiles: 3
       deletions: 1
