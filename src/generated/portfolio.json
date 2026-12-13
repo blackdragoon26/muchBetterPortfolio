@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:53:03.127Z",
+  "generatedAt": "2026-12-13T20:03:04.855Z",
   "filter": {
     "minimumRepositoryStars": 100,
     "maximumPullRequests": 999
@@ -1255,7 +1255,7 @@
       "repositoryUrl": "https://github.com/p4lang/tutorials",
       "repositoryDescription": "P4 language tutorials",
       "organizationLogo": "/generated/organizations/p4lang.jpg",
-      "stars": 1606,
+      "stars": 1608,
       "mergedAt": "2025-04-14T22:26:09Z",
       "additions": 22,
       "deletions": 8,
