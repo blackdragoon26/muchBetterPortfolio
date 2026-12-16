@@ -36,7 +36,7 @@ machine:
       number: 4452
       title: 'docs(README): fix broken introduction and blog links'
   repository: WasmEdge/WasmEdge
-  stars: 10890
+  stars: 10891
 content:
   entries:
     - number: 4470
