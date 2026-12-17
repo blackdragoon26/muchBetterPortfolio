@@ -27,7 +27,7 @@ machine:
       number: 633
       title: 'docs: replace outdated CLA guidance with DCO'
   repository: p4lang/p4runtime
-  stars: 176
+  stars: 177
 content:
   entries:
     - number: 631
