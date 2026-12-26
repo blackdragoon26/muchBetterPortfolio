@@ -5,6 +5,13 @@ tags:
   - opensource
 machine:
   pullRequests:
+    - additions: 139
+      changedFiles: 2
+      deletions: 0
+      href: https://github.com/Project-HAMi/volcano-vgpu-device-plugin/pull/320
+      mergedAt: "2026-12-25T17:36:57Z"
+      number: 320
+      title: 'fix(util): default gpuMemoryFactor to 1 when unset or zero'
     - additions: 120
       changedFiles: 5
       deletions: 0
