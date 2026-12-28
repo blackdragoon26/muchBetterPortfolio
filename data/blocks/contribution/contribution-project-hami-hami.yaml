@@ -105,7 +105,7 @@ machine:
       number: 2221
       title: 'fix(workflow): skip non-translatable issue comments'
   repository: Project-HAMi/HAMi
-  stars: 5628
+  stars: 5709
 content:
   entries:
     - number: 2292
