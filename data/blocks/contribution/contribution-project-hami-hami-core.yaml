@@ -42,7 +42,7 @@ machine:
       number: 444
       title: 'fix(nvml): return NVML_ERROR_INVALID_ARGUMENT when nvmlDeviceGetMemoryInfo memory is NULL'
   repository: Project-HAMi/HAMi-core
-  stars: 366
+  stars: 368
 content:
   entries:
     - number: 452
